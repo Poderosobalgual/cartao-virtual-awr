@@ -3,7 +3,7 @@
 Cartão de visita digital em preto e branco, com palco de refletores animado e dois botões: WhatsApp e Instagram.
 Feito só com HTML, CSS e JavaScript. Não precisa instalar nada.
 
-**No ar:** https://poderosobalgual.github.io/cartao-virtual-awr/
+**Este endereço mudou.** O cartão agora fica em https://cartao-virtual-awr.github.io/ e o código em https://github.com/cartao-virtual-awr/cartao-virtual-awr.github.io. O `index.html` daqui só leva para lá.
 
 ## Arquivos
 
